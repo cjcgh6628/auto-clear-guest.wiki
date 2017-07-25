@@ -9,7 +9,7 @@ The tool can achieve the function in a flow.
 # Detailed Design
 Here to elaborate the summary design in detail, which must be changed much more frequently because of any extension in my mind.
 ## Capture Password
-Currently what I'm thinking of is resort to Selenium. Programs based on Selenium WebDriver can automate browsers very easily.
+Currently what I'm thinking of is resort to Selenium. Programs based on Selenium WebDriver can automate browsers very easily. Another choice would be PhantomJS.
 
 ## Publish Password
 An email with the password sent to my own mailbox must be the most direct way.
